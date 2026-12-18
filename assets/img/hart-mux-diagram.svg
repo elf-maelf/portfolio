@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-label="HART multiplexer data path: a 4-20 mA HART transmitter connects to a HART multiplexer. The 4-20 mA signal continues to the PLC I/O, PLC and HMI, while HART data goes over RS-485 through a converter to the PRM computer.">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#2b2f2d"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: Inter, "Segoe UI", Arial, sans-serif; fill: #1b2420; font-size: 17px; }
+    .b { font-weight: 700; }
+    .lbl { font-size: 14px; fill: #3d4742; }
+    .w { fill: #ffffff; font-weight: 700; }
+  </style>
+
+  <!-- Transmitter -->
+  <rect x="6" y="112" width="128" height="76" rx="6" fill="#e3eed9" stroke="#3d5a47" stroke-width="1.4"/>
+  <text x="70" y="144" text-anchor="middle">Transmitter</text>
+  <text x="70" y="168" text-anchor="middle" class="lbl">4–20 mA + HART</text>
+  <line x1="134" y1="150" x2="160" y2="150" stroke="#2b2f2d" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- HART multiplexer -->
+  <rect x="164" y="12" width="170" height="276" rx="6" fill="#f6f7f4" stroke="#7d847f" stroke-width="1.6" stroke-dasharray="7 5"/>
+  <text x="249" y="40" text-anchor="middle" class="b">HART Mux</text>
+  <text x="249" y="60" text-anchor="middle" class="lbl">MTL / Pepperl+Fuchs</text>
+  <rect x="199" y="76" width="100" height="44" rx="5" fill="#f6e6cc" stroke="#8a6a24" stroke-width="1.4"/>
+  <text x="249" y="104" text-anchor="middle" class="b">Master</text>
+  <line x1="249" y1="120" x2="249" y2="190" stroke="#555" stroke-width="1.4"/>
+  <rect x="199" y="190" width="100" height="44" rx="5" fill="#f6e6cc" stroke="#8a6a24" stroke-width="1.4"/>
+  <text x="249" y="218" text-anchor="middle" class="b">Slave</text>
+
+  <!-- Upper path: 4-20 mA to the PLC -->
+  <line x1="334" y1="98" x2="396" y2="98" stroke="#2b2f2d" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="342" y="86" class="lbl">4–20 mA</text>
+  <rect x="400" y="76" width="100" height="44" rx="5" fill="#dbe8e0" stroke="#1d5a41" stroke-width="1.4"/>
+  <text x="450" y="104" text-anchor="middle">PLC I/O</text>
+  <line x1="500" y1="98" x2="526" y2="98" stroke="#2b2f2d" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="530" y="76" width="90" height="44" rx="5" fill="#dbe8e0" stroke="#1d5a41" stroke-width="1.4"/>
+  <text x="575" y="104" text-anchor="middle">PLC</text>
+  <line x1="620" y1="98" x2="646" y2="98" stroke="#2b2f2d" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="650" y="76" width="100" height="44" rx="5" fill="#dbe8e0" stroke="#1d5a41" stroke-width="1.4"/>
+  <text x="700" y="104" text-anchor="middle">HMI</text>
+
+  <!-- Lower path: HART data over RS-485 to PRM -->
+  <line x1="334" y1="212" x2="396" y2="212" stroke="#2b2f2d" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="400" y="272" class="lbl">RS-485 (HART data)</text>
+  <rect x="400" y="184" width="150" height="56" rx="5" fill="#dbe8e0" stroke="#1d5a41" stroke-width="1.4"/>
+  <text x="475" y="208" text-anchor="middle">Converter</text>
+  <text x="475" y="229" text-anchor="middle" class="lbl">(per vendor manual)</text>
+  <line x1="550" y1="212" x2="576" y2="212" stroke="#2b2f2d" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="580" y="188" width="170" height="48" rx="5" fill="#1d5a41"/>
+  <text x="665" y="218" text-anchor="middle" class="w">PRM Computer</text>
+</svg>
